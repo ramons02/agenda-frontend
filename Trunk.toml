@@ -1,0 +1,15 @@
+# Trunk é o bundler para projetos Rust/WASM
+# Instale: cargo install trunk
+# Dev:     trunk serve
+# Build:   trunk build --release
+
+[build]
+target = "index.html"
+dist = "dist"
+
+[serve]
+port = 3000
+open = false
+
+[watch]
+ignore = ["dist"]
